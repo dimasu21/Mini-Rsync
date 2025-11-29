@@ -1,0 +1,14 @@
+# Python
+__pycache__/
+*.pyc
+
+# Project specific storage
+store/
+temp_source/
+test_data/
+
+# Generated manifests
+manifest*.json
+
+# Streamlit
+.streamlit/
